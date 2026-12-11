@@ -1,0 +1,17 @@
+{
+  "name": "cooker-shitti-counter",
+  "version": "1.0.0",
+  "description": "Cooker Shitti / Whistle Counter & Loud Siren Android & PWA App",
+  "scripts": {
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

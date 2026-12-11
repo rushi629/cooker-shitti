@@ -1,0 +1,9 @@
+{
+  "appId": "com.cookershitti.counter",
+  "appName": "Cooker Shitti Counter",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
